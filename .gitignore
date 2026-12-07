@@ -1,0 +1,5 @@
+nel_trials/
+.venv/
+__pycache__/
+*.pyc
+
