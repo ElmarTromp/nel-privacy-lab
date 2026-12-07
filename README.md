@@ -1,6 +1,10 @@
 # nel-privacy-lab
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24946891.svg)](https://doi.org/10.5281/zenodo.24946891)
+
 Client-side measurement of NEL
+
+The code here is archived on Zenodo ([10.5281/zenodo.24946891](https://doi.org/10.5281/zenodo.24946891)) together with what this repository does not hold: the processed crawl data as CSVs (`analysis/csv/EU`, `analysis/csv/US`) and the runs of `staleness_limit_test/` and `referrer_policy_test/`.
 
 A trial has two sessions on one fresh Chromium profile:
 
